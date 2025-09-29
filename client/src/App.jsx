@@ -5,12 +5,14 @@ import ManageCategory from './pages/ManageCategory/ManageCategory.jsx';
 import ManageItems from './pages/ManageItems/ManageItems.jsx';
 import ManageUsers from './pages/ManageUsers/ManageUsers.jsx';
 import Explore from './pages/Explore/Explore.jsx';
+import { Toaster } from 'react-hot-toast';
 
 
 const App = () => {
   return (
     <div>
     <MenuBar/>
+    <Toaster/>
     <Routes>
       <Route path='/dashboard' element={<Dashboard/>}/>
       <Route path="/category" element={<ManageCategory/>}/>
